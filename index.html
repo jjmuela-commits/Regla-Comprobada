@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regla Comprobada — revisor lógico de código</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="stylesheet" href="web/estilos.css?v=5">
+</head>
+<body>
+<aside class="lateral">
+  <div class="marca"><span class="logo"><i class="ti ti-route"></i></span><div><b>Regla Comprobada</b><small>revisor lógico de código</small></div></div>
+  <div class="proyecto-actual" id="proyecto-actual"><i class="ti ti-folder"></i><span>Sin proyecto</span></div>
+  <nav id="menu">
+    <button data-vista="inicio" class="activo"><i class="ti ti-home"></i>Cargar proyecto</button>
+    <button data-vista="salud" data-necesita="1"><i class="ti ti-heartbeat"></i>Salud del proyecto</button>
+    <button data-vista="errores" data-necesita="1"><i class="ti ti-bug"></i>Errores en el código</button>
+    <button data-vista="mapa" data-necesita="1"><i class="ti ti-map-2"></i>Mapa de la ciudad</button>
+    <button data-vista="pruebas" data-necesita="1"><i class="ti ti-file-check"></i>Pruebas y reporte</button>
+    <div class="separador">Extras</div>
+    <button data-vista="laboratorio"><i class="ti ti-flask"></i>Laboratorio</button>
+    <button data-vista="presentacion"><i class="ti ti-presentation"></i>Modo presentación</button>
+    <button data-vista="ayuda"><i class="ti ti-help-circle"></i>Ayuda</button>
+  </nav>
+  <div class="motor" id="estado-motor"><span class="punto"></span><span>Preparando el motor…</span></div>
+  <div class="creditos">ESPE · Modelos Discretos · Grupo 3</div>
+</aside>
+
+<main>
+  <section class="vista activa" id="vista-inicio"></section>
+  <section class="vista" id="vista-salud"></section>
+  <section class="vista" id="vista-errores"></section>
+  <section class="vista" id="vista-mapa"></section>
+  <section class="vista" id="vista-pruebas"></section>
+  <section class="vista" id="vista-laboratorio"></section>
+  <section class="vista" id="vista-presentacion"></section>
+  <section class="vista" id="vista-ayuda"></section>
+</main>
+
+<div class="cortina" id="cortina" hidden><div class="tarjeta-carga"><div class="girando"></div><p id="cortina-texto">Revisando…</p></div></div>
+<div class="avisos" id="avisos"></div>
+<div class="guia" id="guia" hidden></div>
+
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js"></script>
+<script src="web/util.js?v=5"></script>
+<script src="web/motor.js?v=5"></script>
+<script src="web/mapa.js?v=5"></script>
+<script src="web/vistas.js?v=5"></script>
+<script src="web/laboratorio.js?v=5"></script>
+<script src="web/app.js?v=5"></script>
+</body>
+</html>
