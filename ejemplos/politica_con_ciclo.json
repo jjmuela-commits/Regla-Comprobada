@@ -1,0 +1,15 @@
+{
+  "nombre": "Política con error: herencia circular",
+  "roles": {
+    "docente": ["coordinador"],
+    "coordinador": ["admin"],
+    "admin": ["docente"]
+  },
+  "atributos": ["mfa"],
+  "usuarios": [
+    {"nombre": "eva", "roles": ["admin"], "atributos": {"mfa": true}}
+  ],
+  "acciones": {
+    "borrar_usuario": "admin and mfa"
+  }
+}

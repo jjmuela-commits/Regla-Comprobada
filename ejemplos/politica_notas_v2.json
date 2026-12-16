@@ -1,0 +1,26 @@
+{
+  "nombre": "Sistema de notas universitario - versión 2 (propuesta de cambio)",
+  "roles": {
+    "estudiante": [],
+    "docente": [],
+    "coordinador": ["docente"],
+    "admin": ["coordinador"]
+  },
+  "atributos": ["mfa", "es_titular", "periodo_abierto"],
+  "contexto": {"periodo_abierto": true},
+  "usuarios": [
+    {"nombre": "ana",    "roles": ["estudiante"],  "atributos": {"mfa": false}},
+    {"nombre": "bruno",  "roles": ["docente"],     "atributos": {"es_titular": true, "mfa": false}},
+    {"nombre": "carla",  "roles": ["coordinador"], "atributos": {"mfa": true}},
+    {"nombre": "diego",  "roles": ["admin"],       "atributos": {"mfa": false}},
+    {"nombre": "eva",    "roles": ["admin"],       "atributos": {"mfa": true}},
+    {"nombre": "fabian", "roles": ["estudiante"],  "atributos": {"mfa": true}}
+  ],
+  "acciones": {
+    "ver_notas":      "not (not estudiante and not docente)",
+    "editar_notas":   "(docente and es_titular and periodo_abierto) or (admin and mfa)",
+    "publicar_notas": "coordinador and mfa",
+    "exportar_notas": "coordinador and mfa or admin",
+    "borrar_usuario": "admin -> mfa"
+  }
+}
