@@ -4,7 +4,7 @@
 
 ## A1. Abrirla
 
-- **Con internet:** entra a https://kszambrano3-stack.github.io/Proyecto/. La primera vez tarda unos segundos en preparar el motor de Python dentro del navegador; abajo a la izquierda aparece «Motor listo» cuando termina. No hay que instalar nada ni usar la consola.
+- **Con internet:** entra a https://jjmuela-commits.github.io/Regla-Comprobada/. La primera vez tarda unos segundos en preparar el motor de Python dentro del navegador; abajo a la izquierda aparece «Motor listo» cuando termina. No hay que instalar nada ni usar la consola.
 - **Sin internet en la página, pero con el proyecto descargado:** abre una terminal en la carpeta del proyecto, ejecuta `python -m http.server 8000` y entra a http://localhost:8000. (La primera carga sí necesita internet para bajar Pyodide y los íconos.)
 
 ## A2. Cargar un proyecto

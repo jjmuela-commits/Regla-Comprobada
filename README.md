@@ -8,7 +8,7 @@ Proyecto ABP de **Modelos Discretos para la Ingeniería**, Universidad de las Fu
 
 ## Cómo abrirlo (sin instalar nada)
 
-- **En línea:** https://kszambrano3-stack.github.io/Proyecto/ (GitHub Pages). Solo hace falta un navegador con internet; el motor en Python se ejecuta dentro del navegador con [Pyodide](https://pyodide.org), así que no hay que instalar Python ni usar la consola.
+- **En línea:** https://jjmuela-commits.github.io/Regla-Comprobada/ (GitHub Pages). Solo hace falta un navegador con internet; el motor en Python se ejecuta dentro del navegador con [Pyodide](https://pyodide.org), así que no hay que instalar Python ni usar la consola.
 - **En la computadora:** dentro de la carpeta del proyecto, `python -m http.server 8000` y abrir http://localhost:8000. (Abrir `index.html` con doble clic no funciona: el navegador no deja leer los archivos del motor sin un servidor.)
 
 ## Apartados
@@ -88,10 +88,12 @@ La versión anterior, con las mismas funciones de lógica en pestañas, sigue di
 Requisitos: Python 3.9 o superior con Tkinter (incluido en Windows y macOS; en Linux: `sudo apt install python3-tk`). No hay que instalar librerías.
 
 ```
-git clone https://github.com/kszambrano3-stack/Proyecto.git
-cd Proyecto
+git clone https://github.com/jjmuela-commits/Regla-Comprobada.git
+cd Regla-Comprobada
 python main.py
 ```
+
+La versión entregada en la Unidad 1, con su historial de cambios, sigue en https://github.com/kszambrano3-stack/Proyecto.
 
 El manual de uso, pestaña por pestaña, está en [MANUAL_USUARIO.md](MANUAL_USUARIO.md).
 
