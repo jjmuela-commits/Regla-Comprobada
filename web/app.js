@@ -293,7 +293,7 @@ const Presentacion = {
   pasos: [
     { titulo: "Regla Comprobada", texto: "Un revisor que usa lógica proposicional para encontrar condiciones imposibles en código real de Python y Java.",
       hacer: async () => { if (!App.proyecto) await App.cargar(() => Fuentes.ejemplo()); App.ir("inicio"); } },
-    { titulo: "La salud del proyecto", texto: "Revisamos 5 archivos de un sistema de biblioteca. Cada problema baja la nota; aquí se ve qué archivo necesita más ayuda.",
+    { titulo: "La salud del proyecto", texto: "La nota resume los 5 archivos del ejemplo. Cada problema la baja, y la lista muestra qué archivo necesita más atención.",
       hacer: () => App.ir("salud") },
     { titulo: "Un error real", texto: "En login.py, la línea 15 pregunta si quedan intentos… justo después de un bucle que solo termina cuando ya no quedan.",
       hacer: () => { App.estado.archivo = "login.py"; App.ir("errores"); const h = App.archivoActual().hallazgos.find(x => x.linea === 15); if (h) App.elegirHallazgo(h.id); } },
@@ -313,9 +313,9 @@ const Presentacion = {
 
   preparar() {
     $("#vista-presentacion").innerHTML = `
-      <div class="encabezado"><div><h1>Modo presentación</h1><p class="suave">Un recorrido guiado de ${this.pasos.length} pasos con el proyecto de ejemplo, para exponer sin improvisar.</p></div></div>
+      <div class="encabezado"><div><h1>Recorrido guiado</h1><p class="suave">Conoce la herramienta en ${this.pasos.length} pasos con el proyecto de ejemplo. Cada paso abre el apartado que corresponde y explica qué estás viendo.</p></div></div>
       <div class="panel diapositiva"><ol style="line-height:1.9;margin:0 0 16px">${this.pasos.map(p => `<li><b>${p.titulo}.</b> <span class="suave">${p.texto}</span></li>`).join("")}</ol>
-      <button class="principal" id="btn-presentar">${icono("player-play")}Empezar la presentación</button>
+      <button class="principal" id="btn-presentar">${icono("player-play")}Empezar el recorrido</button>
       <span class="tenue" style="margin-left:10px">Usa → y ← del teclado para avanzar y retroceder; Esc para salir.</span></div>`;
     $("#btn-presentar").onclick = () => this.empezar();
     document.addEventListener("keydown", e => {

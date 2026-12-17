@@ -37,7 +37,7 @@ const Vistas = {
         <div class="panel opcion">
           <span class="icono" style="background:var(--verde-f);color:var(--verde)">${icono("books")}</span>
           <h2>Proyecto de ejemplo</h2>
-          <p>Un sistema de biblioteca en Python y Java con errores lógicos escondidos. Ideal para la exposición.</p>
+          <p>Un sistema de biblioteca en Python y Java con errores lógicos escondidos. Ideal para conocer la herramienta.</p>
           <button class="principal" id="btn-ejemplo">${icono("player-play")}Abrir el ejemplo</button>
         </div>
         <div class="panel opcion">
