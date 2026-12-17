@@ -21,7 +21,7 @@ Proyecto ABP de **Modelos Discretos para la Ingeniería**, Universidad de las Fu
 | Mapa de la ciudad | Grafo de flujo de cada función. Un personaje recorre un camino (1×, 2×, 4× o saltar), la narración explica cada cruce y se ilumina la línea de código. «Todas las rutas a la vez» lanza un personaje por camino posible | 3.1 Grafos dirigidos, caminos |
 | Pruebas y reporte | Un caso de prueba por camino posible, con los valores que lo provocan, en `unittest` o JUnit 5; reporte en Markdown del proyecto | 2.1 Conteo de caminos |
 | Laboratorio | **Permisos:** qué usuario gana o pierde cada permiso entre dos políticas, con el grafo de herencia de roles. **Contraseñas:** cuántas cumplen la política (inclusión-exclusión) y tiempo de fuerza bruta | 1.1.5 Cuantificadores, 3.1 Grafos, 2.1 Combinatoria |
-| Modo presentación | Recorrido guiado de 9 pasos con el proyecto de ejemplo (flechas ← → del teclado) | — |
+| Recorrido guiado | Guía de 9 pasos para quien usa la herramienta por primera vez: abre el proyecto de ejemplo y explica cada apartado (flechas ← → del teclado) | — |
 
 | | |
 |---|---|

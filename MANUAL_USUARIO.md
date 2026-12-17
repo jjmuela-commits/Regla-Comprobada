@@ -56,9 +56,9 @@ Elige una función: la tabla muestra un caso de prueba por cada camino posible, 
 - **Permisos:** compara la política de notas versión 1 con la versión 2 (o carga tus propios `.json`). La tabla usuarios × acciones marca en rojo (+) los permisos que alguien gana, en ámbar (−) los que pierde y con ✔ los que se mantienen. A la derecha está el grafo dirigido de herencia de roles.
 - **Contraseñas:** escribe una contraseña (no se guarda ni se envía) para ver si cumple la política y en cuánto tiempo se descifraría. Ajusta el largo mínimo, las clases exigidas y la velocidad del atacante para ver el conteo por inclusión-exclusión paso a paso.
 
-## A8. Modo presentación
+## A8. Recorrido guiado
 
-«Empezar la presentación» abre el ejemplo y recorre 9 pasos (salud, un error real, su tabla de verdad, el mapa, todas las rutas, el arreglo, las pruebas y el laboratorio). Usa los botones o las flechas ← → del teclado; Esc para salir.
+Pensado para quien usa la herramienta por primera vez. «Empezar el recorrido» abre el ejemplo y recorre 9 pasos (salud, un error real, su tabla de verdad, el mapa, todas las rutas, el arreglo, las pruebas y el laboratorio). Usa los botones o las flechas ← → del teclado; Esc para salir.
 
 # Parte B. Versión de escritorio (Tkinter)
 
