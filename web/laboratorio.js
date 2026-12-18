@@ -55,7 +55,7 @@ const Laboratorio = {
         <div class="rejilla" style="align-content:start">
           <div class="panel fila" style="gap:16px">
             <i class="ti ti-${estado === "bien" ? "circle-check" : "alert-triangle"} c-${estado}" style="font-size:40px"></i>
-            <div style="flex:1"><b style="font-size:18px" class="c-${estado}">${titulo}</b><br><span class="suave">${ganan.length ? esc([...new Set(ganan.map(g => g.sujeto))].join(", ")) + " ganan permisos que no tenían" : "Nadie gana permisos de más"}</span></div>
+            <div style="flex:1 1 200px"><b style="font-size:18px" class="c-${estado}">${titulo}</b><br><span class="suave">${ganan.length ? esc([...new Set(ganan.map(g => g.sujeto))].join(", ")) + " ganan permisos que no tenían" : "Nadie gana permisos de más"}</span></div>
             <div class="cifra" style="text-align:center"><b class="c-mal">${ganan.length}</b><small>ganados</small></div>
             <div class="cifra" style="text-align:center"><b class="c-aviso">${pierden.length}</b><small>perdidos</small></div>
             <div class="cifra" style="text-align:center"><b>${malas.length}</b><small>reglas cambian</small></div>

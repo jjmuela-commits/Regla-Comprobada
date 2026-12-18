@@ -176,7 +176,8 @@ const Vistas = {
     }).join("");
     if (a.errores.length) cuerpo.insertAdjacentHTML("afterbegin", `<div class="linea mal" style="white-space:normal"><span></span><span></span><span>${esc(a.errores.join(" "))}</span></div>`);
     const objetivo = vista ? cuerpo.querySelector(".puesta") : cuerpo.querySelector(".elegida");
-    if (objetivo) objetivo.scrollIntoView({ block: "center" });
+    // Se mueve solo la caja del código, no la página (en el celular la página entera se desplazaría).
+    if (objetivo) cuerpo.scrollTop += objetivo.getBoundingClientRect().top - cuerpo.getBoundingClientRect().top - cuerpo.clientHeight / 2;
   },
 
   detalleErrores(a, estado) {
@@ -286,7 +287,11 @@ const Vistas = {
       </div>`;
     }).join("");
     const marcado = $("#lista-caminos .elegido");
-    if (marcado) marcado.scrollIntoView({ block: "nearest" });
+    if (marcado) {
+      const lista = $("#lista-caminos"), r = marcado.getBoundingClientRect(), c = lista.getBoundingClientRect();
+      if (r.top < c.top) lista.scrollTop += r.top - c.top;
+      else if (r.bottom > c.bottom) lista.scrollTop += r.bottom - c.bottom;
+    }
   },
 
   codigoMapa(archivo, funcion, linea) {

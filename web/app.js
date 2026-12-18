@@ -38,6 +38,9 @@ const App = {
     this.marcarMenu();
     this.pintar();
     $("main").scrollTop = 0;
+    // En el celular el menú es una fila que se desliza: deja visible el botón activo.
+    const menu = $("#menu"), b = $("#menu button.activo");
+    if (b && menu.scrollWidth > menu.clientWidth) menu.scrollLeft += b.getBoundingClientRect().left - menu.getBoundingClientRect().left - (menu.clientWidth - b.offsetWidth) / 2;
   },
 
   pintar() {
