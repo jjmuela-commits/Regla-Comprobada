@@ -8,7 +8,7 @@ Proyecto ABP de **Modelos Discretos para la Ingeniería**, Universidad de las Fu
 
 ## Cómo abrirlo (sin instalar nada)
 
-- **En línea:** https://jjmuela-commits.github.io/Regla-Comprobada/ (GitHub Pages). Solo hace falta un navegador con internet; el motor en Python se ejecuta dentro del navegador con [Pyodide](https://pyodide.org), así que no hay que instalar Python ni usar la consola.
+- **En línea:** https://jjmuela-commits.github.io/Regla-Comprobada/ (GitHub Pages). Funciona en computadora y en celular; solo hace falta un navegador con internet; el motor en Python se ejecuta dentro del navegador con [Pyodide](https://pyodide.org), así que no hay que instalar Python ni usar la consola.
 - **En la computadora:** dentro de la carpeta del proyecto, `python -m http.server 8000` y abrir http://localhost:8000. (Abrir `index.html` con doble clic no funciona: el navegador no deja leer los archivos del motor sin un servidor.)
 
 ## Apartados
